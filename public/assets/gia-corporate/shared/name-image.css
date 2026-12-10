@@ -1,0 +1,31 @@
+img.representative-name {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  margin-block-end: 0.45rem;
+}
+
+.portrait-stage .portrait img.representative-name {
+  position: absolute;
+  inset-block-start: calc(100% + 0.25rem);
+  inset-inline-start: 50%;
+  margin: 0;
+  inline-size: 108px;
+  max-inline-size: 100%;
+  block-size: auto;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 599px) {
+  .founder-person img.representative-name {
+    inline-size: 120px;
+  }
+
+  .portrait-stage .portrait img.representative-name {
+    inline-size: 94px;
+  }
+
+  .bridge-name img.representative-name {
+    inline-size: 114px;
+  }
+}

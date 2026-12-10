@@ -1,0 +1,10 @@
+.hero-copy-text {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+  font-size: clamp(28px, 6vw, 76px);
+  line-height: 1.6;
+}

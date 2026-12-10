@@ -1,0 +1,287 @@
+.business .hero-content .hero-lead {
+  text-wrap: wrap;
+}
+.business-copy-line {
+  display: block;
+}
+
+.business .service-paths a:nth-child(n) {
+  transform: none;
+}
+
+.business .service-paths .service-name {
+  display: block;
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.35rem, 2.15vw, 2rem);
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.business .service-paths a:hover .service-name,
+.business .service-paths a:focus-visible .service-name {
+  color: #16786b;
+}
+
+.business .service-paths .service-benefit {
+  margin-bottom: 0.65rem;
+  color: var(--ink);
+  font-size: 1rem;
+  letter-spacing: normal;
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+.business .change-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: stretch;
+  gap: clamp(0.65rem, 1.6vw, 1.5rem);
+  padding: clamp(1.25rem, 2.8vw, 2.5rem);
+  border-radius: 4px 34px 6px 27px;
+  background: #fffefa;
+}
+
+.business .change-flow > div:nth-child(n) {
+  min-width: 0;
+  padding: 0;
+}
+
+.business .change-flow > div::after,
+.business .allocation-diagram::after {
+  content: none;
+}
+
+.business .diagram-arrow {
+  align-self: center;
+  justify-self: center;
+  width: clamp(24px, 3vw, 39px);
+  height: auto;
+  fill: none;
+  stroke: #508373;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.business .change-flow p {
+  margin: 0.55rem 0 0;
+  padding: 0;
+  font-size: clamp(0.9375rem, 1.18vw, 1.0625rem);
+  line-height: 1.8;
+}
+
+.business .change-flow .change-label {
+  width: fit-content;
+  margin: 0;
+  padding: 0.22em 0.43em;
+  background: #f6edcfa8;
+  color: #30594d;
+  font-size: clamp(0.95rem, 1.35vw, 1.15rem);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.business .change-flow > div:nth-of-type(2) .change-label {
+  background: #dfedf1;
+}
+.business .change-flow > div:nth-of-type(3) .change-label {
+  background: #f3e4ea;
+}
+
+.business .allocation-diagram {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 4rem);
+  padding: clamp(1.3rem, 4vw, 3.25rem);
+  background: #f3f6ee;
+}
+
+.business .allocation-diagram > div {
+  justify-self: center;
+  width: fit-content;
+}
+
+.business .allocation-diagram h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  color: #294c3e;
+  font-size: clamp(1.05rem, 1.75vw, 1.5rem);
+}
+
+.business .allocation-diagram h3::before {
+  content: "";
+  flex: 0 0 0.77em;
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: #9bc8d5;
+  transform: rotate(-11deg);
+}
+
+.business .allocation-diagram > div:last-child h3::before {
+  border-radius: 50%;
+  background: #dfa6bf;
+  transform: none;
+}
+
+.business .allocation-diagram ul {
+  margin: 0.7rem 0 0;
+  padding-inline-start: 1.25em;
+  line-height: 1.85;
+}
+
+.business .allocation-diagram li::marker {
+  color: #658878;
+  font-size: 0.75em;
+}
+
+.business .change-flow .business-clause,
+.business #company-note .journey .business-clause {
+  display: inline-block;
+  max-inline-size: 100%;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+}
+
+.business .journey li,
+.business .next-paths > div:last-child {
+  border-top: 0;
+}
+
+.business #company-note .journey li {
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+  padding: 0;
+}
+
+.business .journey li::before,
+.business .process-trail li::before {
+  content: "";
+  display: block;
+  position: static;
+  width: 1.55rem;
+  aspect-ratio: 1;
+  margin: 0;
+  border-radius: 48% 52% 50% 47%;
+  background: #dfa6bf;
+}
+
+.business :is(.journey, .process-trail) li:nth-child(2)::before {
+  border-radius: 0;
+  clip-path: polygon(51% 0, 100% 96%, 0 89%);
+  background: #9bc8d5;
+}
+
+.business :is(.journey, .process-trail) li:nth-child(3)::before {
+  border-radius: 0;
+  clip-path: polygon(0 17%, 84% 0, 100% 83%, 17% 100%);
+  background: #e9d878;
+}
+
+.business :is(.journey, .process-trail) li:nth-child(4)::before {
+  background: #a2cdbd;
+}
+.business .process-trail li::before,
+.business .network-journey li::before {
+  margin-bottom: 0.7rem;
+}
+.business #company-note .journey b {
+  font-size: clamp(1.0625rem, 1.55vw, 1.3125rem);
+}
+.business #company-note .journey p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.business .case-story dl > div {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.business .case-story dt {
+  color: #365a4a;
+  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+  font-weight: 700;
+}
+
+.business .next-paths > div:not(:last-child) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.business .next-paths > div:not(:last-child) > .gia-cta {
+  margin-block-start: auto;
+}
+
+@media (max-width: 767px) {
+  .business .next-paths > div:not(:last-child) > .gia-cta {
+    padding-inline: 24px 46px;
+  }
+}
+
+@media (max-width: 680px) {
+  .business .next-paths {
+    grid-template-columns: 1fr;
+  }
+
+  .business .next-paths > div:not(:last-child) > .gia-cta {
+    margin-block-start: 0.4rem;
+  }
+
+  .business .change-flow,
+  .business .allocation-diagram {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+  }
+
+  .business .diagram-arrow {
+    transform: rotate(90deg);
+  }
+  .business .allocation-diagram > div {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 599px) {
+  .business .service-paths a:nth-child(n) {
+    grid-template-columns: clamp(48px, 16vw, 75px) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .business .service-paths .index-art {
+    width: 100%;
+    height: auto;
+  }
+
+  .business .service-paths .service-name,
+  .business .service-paths .service-benefit {
+    grid-column: 2;
+    margin: 0;
+  }
+
+  .business #company-note .journey li {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.8rem;
+    align-items: center;
+  }
+  .business #company-note .journey p {
+    grid-column: 2;
+  }
+  .business .process-trail li::before,
+  .business .network-journey li::before {
+    position: absolute;
+    inset: 0 auto auto 1rem;
+  }
+  .business .network-journey li::before {
+    inset-block-start: 1.45rem;
+  }
+  .business .process-trail li:not(:last-child)::after {
+    top: 2.35rem;
+  }
+}

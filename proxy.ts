@@ -21,7 +21,8 @@ export const config = {
      * - _next/image        （画像最適化）
      * - favicon.ico
      * - 各種画像拡張子直リク
+     * - コーポレートサイトの静的HTML・CSS・JS・フォント（ログイン状態を使わない）
      */
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|assets/gia-corporate/|corporate/|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
   ],
 };

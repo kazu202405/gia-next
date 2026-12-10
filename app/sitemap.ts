@@ -1,9 +1,20 @@
 import type { MetadataRoute } from "next";
+import { CORPORATE_PAGES } from "@/lib/corporate-site";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://gia2018.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // コーポレートサイトのうち、下の一覧に無いページ（/business・/company）を足す
+  const corporateExtras: MetadataRoute.Sitemap = CORPORATE_PAGES.filter(
+    ({ path }) => path !== "/" && path !== "/about",
+  ).map(({ path }) => ({
+    url: `${siteUrl}${path}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
   return [
+    ...corporateExtras,
     {
       url: siteUrl,
       lastModified: new Date(),

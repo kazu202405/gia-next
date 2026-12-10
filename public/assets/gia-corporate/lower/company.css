@@ -1,0 +1,90 @@
+.company .profile-layout {
+  display: block;
+  max-inline-size: 50rem;
+  margin-block-start: clamp(1rem, 3vw, 2rem);
+}
+
+.company .profile-intro {
+  display: block;
+}
+
+.company .profile-table {
+  display: grid;
+  gap: clamp(1.4rem, 3vw, 2rem);
+  margin-block-start: clamp(2rem, 4vw, 3.25rem);
+  border: 0;
+}
+
+.company .profile-table > div {
+  padding: 0;
+  border: 0;
+}
+
+.company .profile-table dt {
+  color: #365a4a;
+  font-size: clamp(1rem, 1.4vw, 1.1875rem);
+  font-weight: 700;
+}
+
+.company .profile-table dd {
+  overflow-wrap: break-word;
+}
+
+.company .profile-phrase {
+  display: inline-block;
+  max-inline-size: 100%;
+}
+
+.company .profile-inquiry-link {
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
+}
+
+.company .path-heading {
+  display: block;
+  max-inline-size: 50rem;
+}
+
+.company .path-heading > p {
+  margin-block-start: 1rem;
+}
+
+.company .company-journey::before {
+  content: none;
+}
+
+.company .company-journey li:nth-child(n) {
+  padding: 0;
+}
+
+.company :is(.profile-intro, .path-heading, .company-journey, .person-bridge, .company-next) p {
+  line-break: strict;
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+
+.company .company-journey h3 {
+  text-wrap: balance;
+}
+
+.company .bridge-portrait {
+  padding: 0;
+}
+
+.company .bridge-name > span {
+  font-size: 0.9375rem;
+  letter-spacing: normal;
+}
+
+@media (max-width: 599px) {
+  .company .profile-table > div {
+    gap: 0.25rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .company #profile-email {
+    font-size: 0.84375rem;
+  }
+}

@@ -1,0 +1,447 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow-down" viewBox="0 0 24 24">
+    <path d="M12 4V20M5 13L12 20L19 13" />
+  </symbol>
+  <symbol id="arrow-right" viewBox="0 0 24 24">
+    <path d="M3 12H20M13 5L20 12L13 19" />
+  </symbol>
+  <symbol overflow="visible" id="closing" viewBox="0 0 1440 640">
+    <circle cx="16" cy="234" r="103" fill="#f2ef53" />
+    <path d="M65 4L250 49L202 222L11 176Z" fill="#bfa4c8" />
+    <path d="M90 24C11 98 163 135 185 86" fill="none" stroke="#fffefb" stroke-width="3" />
+    <path d="M1249 402L1447 354L1499 570L1309 612Z" fill="#e96e9d" />
+    <path d="M1338 285L1460 359L1284 410Z" fill="#78b6cb" />
+    <path
+      d="M1191 484C1129 520 1224 576 1233 525S1325 569 1337 537"
+      fill="none"
+      stroke="#18a593"
+      stroke-width="3"
+    />
+    <path
+      d="M180 454C122 512 235 530 229 485S319 485 293 541"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="company-edge" viewBox="0 0 180 420">
+    <path d="M-82 93C18-13 158 99 137 221S-21 445-91 346Z" fill="#78b6cb" />
+    <path
+      d="M-12 80L96 285M-27 118L72 316M-40 153L50 348"
+      stroke="#fffefb"
+      stroke-width="3"
+      opacity=".55"
+    />
+  </symbol>
+  <symbol id="connection-icon" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="36" r="12" />
+    <circle cx="27" cy="59" r="10" />
+    <circle cx="94" cy="57" r="10" />
+    <path
+      d="M43 82V65Q44 52 60 52Q76 52 77 65V83M10 103V84Q10 72 26 72Q41 72 42 84V102M78 101V82Q78 70 94 70Q109 70 110 82V102M52 85L52 108M68 85L68 108"
+    />
+  </symbol>
+  <symbol id="connection-motifs" viewBox="0 0 340 230">
+    <circle cx="222" cy="143" r="63" fill="#e96e9d" />
+    <path d="M48 37L205 14L229 174L72 198Z" fill="#f2ef53" />
+    <path d="M224 22L287 106L186 120Z" fill="#78b6cb" />
+    <path
+      d="M16 153C54 111 58 182 96 151S139 181 153 170"
+      fill="none"
+      stroke="#18a593"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+    <path
+      d="M252 152L283 169M246 163L278 181M240 175L273 193"
+      fill="none"
+      stroke="#bfa4c8"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+  </symbol>
+  <symbol id="development" viewBox="0 0 470 300">
+    <defs>
+      <pattern
+        id="dev-lines"
+        width="30"
+        height="30"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(-18)"
+      >
+        <path d="M0 0V30" stroke="#fffefb" stroke-width="3" opacity=".6" />
+      </pattern>
+    </defs>
+    <path
+      d="M113 43C210 8 297 57 314 143S248 273 146 259S15 80 113 43Z"
+      fill="#78b6cb"
+    />
+    <path
+      d="M113 43C210 8 297 57 314 143S248 273 146 259S15 80 113 43Z"
+      fill="url(#dev-lines)"
+    />
+    <path d="M343 14L430 155L272 151Z" fill="#f2ef53" />
+    <g transform="translate(100 69)">
+      <rect
+        width="273"
+        height="167"
+        rx="9"
+        fill="#fffefb"
+        stroke="#34483d"
+        stroke-width="2"
+      />
+      <path d="M0 30H273" stroke="#34483d" stroke-width="1.5" />
+      <circle cx="17" cy="16" r="3" fill="#e96e9d" />
+      <circle cx="29" cy="16" r="3" fill="#f2ef53" />
+      <circle cx="41" cy="16" r="3" fill="#18a593" />
+      <path
+        d="M76 61L47 91L76 120M194 61L224 91L194 120M153 56L123 130"
+        fill="none"
+        stroke="#34483d"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+      <path
+        d="M-17 176H290"
+        stroke="#34483d"
+        stroke-width="2"
+        stroke-linecap="round"
+      />
+    </g>
+    <path
+      d="M12 221C22 180 70 189 56 215S94 263 122 234"
+      fill="none"
+      stroke="#e96e9d"
+      stroke-width="3"
+    />
+    <path
+      d="M382 213L425 239M374 227L416 253"
+      stroke="#18a593"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="external-link" viewBox="0 0 24 24">
+    <rect x="8" y="4" width="12" height="12" rx=".5" />
+    <path d="M15 16V20H4V9H8" />
+  </symbol>
+  <symbol id="footer-mark" viewBox="0 0 200 170">
+    <path d="M10 38L112 6L146 121L43 156Z" fill="#f2ef53" />
+    <path
+      d="M57 22C13 85 90 121 109 85"
+      fill="none"
+      stroke="#25392f"
+      stroke-width="3"
+    />
+    <path d="M145 32L193 76L145 102Z" fill="#78b6cb" />
+  </symbol>
+  <symbol id="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none">
+    <path fill="#25392f" d="M0 33C223 0 392 58 623 31S1078 11 1440 30V60H0Z" />
+  </symbol>
+  <symbol id="founder" viewBox="0 0 650 720">
+    <defs>
+      <pattern id="founder-dots" width="9" height="9" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#78b6cb" />
+      </pattern>
+    </defs>
+    <path
+      d="M113 116C227 44 491 52 570 212S543 570 374 625S82 570 58 387S-1 187 113 116Z"
+      fill="url(#founder-dots)"
+    />
+    <path
+      d="M127 125C242 92 478 119 505 276S443 589 280 564S66 446 62 308S66 144 127 125Z"
+      fill="#18a593"
+    />
+    <path
+      d="M80 204C157 207 445 175 495 243M64 261C168 280 410 225 509 292M66 323C197 352 398 284 509 355M77 387C178 409 387 357 489 414M108 449C202 466 366 428 456 471"
+      fill="none"
+      stroke="#8fbf71"
+      stroke-width="3"
+      opacity=".55"
+    />
+    <path d="M459 53L580 182L400 203Z" fill="#f2ef53" />
+    <path d="M34 480L159 453L186 587L60 612Z" fill="#bfa4c8" />
+    <path
+      d="M83 493L175 553M73 517L178 583"
+      stroke="#fffefb"
+      stroke-width="3"
+      opacity=".7"
+    />
+    <path
+      d="M481 513C602 429 603 582 535 560S535 630 615 598"
+      fill="none"
+      stroke="#e96e9d"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="guild" viewBox="0 0 470 300">
+    <path d="M76 22L271 47L247 249L47 223Z" fill="#e96e9d" />
+    <path
+      d="M61 96L256 121M55 124L252 149M51 153L248 178"
+      stroke="#fffefb"
+      stroke-width="3"
+      opacity=".35"
+    />
+    <circle cx="339" cy="171" r="91" fill="#f2ef53" />
+    <g fill="#fffefb" stroke="#34483d" stroke-width="2" stroke-linejoin="round">
+      <path d="M105 72H284V163H191L155 195V163H105Z" />
+      <path d="M241 177H387V253H350L320 279V253H241Z" />
+    </g>
+    <g fill="#18a593">
+      <circle cx="150" cy="115" r="5" />
+      <circle cx="194" cy="115" r="5" />
+      <circle cx="238" cy="115" r="5" />
+    </g>
+    <path
+      d="M268 209H360M268 227H329M300 41C351-6 365 79 400 49"
+      fill="none"
+      stroke="#34483d"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M8 248C57 211 44 299 97 259"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="judgment-icon" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path
+      d="M36 25L84 25L87 90L32 90Z M44 16L74 16L74 33L44 33Z M44 47L74 47M44 59L74 59M44 71L66 71M44 81L58 81"
+    />
+    <path d="M27 38L21 40L25 100L75 98" />
+  </symbol>
+  <symbol id="judgment-motifs" viewBox="0 0 340 230">
+    <path d="M38 138L128 113L153 207L63 229Z" fill="#bfa4c8" />
+    <path
+      d="M155 7Q160 5 164 13L267 208Q269 214 261 212L20 191Q14 189 20 181Z"
+      fill="#78b6cb"
+    />
+    <path
+      d="M73 74L242 78M58 98L251 104M43 122L265 129M32 147L276 155"
+      stroke="#fffefb"
+      stroke-width="2.4"
+      opacity=".28"
+    />
+    <circle cx="265" cy="67" r="32" fill="#f2ef53" />
+    <path
+      d="M27 52C51 27 83 31 73 51S38 73 64 83"
+      fill="none"
+      stroke="#18a593"
+      stroke-width="2.6"
+      stroke-linecap="round"
+    />
+  </symbol>
+  <symbol overflow="visible" id="mission" viewBox="0 0 1440 1000">
+    <defs>
+      <pattern
+        id="vision21-dots"
+        width="10"
+        height="10"
+        patternUnits="userSpaceOnUse"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#e96e9d" />
+      </pattern>
+    </defs>
+    <circle cx="-12" cy="775" r="193" fill="url(#vision21-dots)" />
+    <g transform="translate(1240 70) rotate(12)">
+      <path d="M0 0L126 185L-100 180Z" fill="#78b6cb" opacity=".55" />
+      <path
+        d="M-45 120L70 136M-34 99L56 113"
+        stroke="#18a593"
+        stroke-width="2.3"
+        opacity=".65"
+      />
+    </g>
+    <g transform="translate(1354 814) rotate(-14)">
+      <path d="M-95-85L91-98L106 100L-82 110Z" fill="#18a593" opacity=".42" />
+      <path
+        d="M-55-40C-5-83 50-27 2 7S2 73 53 45"
+        fill="none"
+        stroke="#f2ef53"
+        stroke-width="3"
+      />
+    </g>
+  </symbol>
+  <symbol id="product-collage" viewBox="0 0 800 750">
+    <defs>
+      <pattern
+        id="p3-grid"
+        width="44"
+        height="44"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(13)"
+      >
+        <path
+          d="M0 0H44V44"
+          fill="none"
+          stroke="#8fbf71"
+          stroke-width="2.5"
+          opacity=".7"
+        />
+      </pattern>
+      <pattern id="p3-dot" width="8" height="8" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#78b6cb" />
+      </pattern>
+    </defs>
+    <circle cx="354" cy="370" r="277" fill="url(#p3-dot)" />
+    <g transform="translate(25 130) rotate(-14 220 220)">
+      <circle cx="220" cy="220" r="180" fill="#18a593" />
+      <circle cx="220" cy="220" r="180" fill="url(#p3-grid)" />
+    </g>
+    <path d="M570 42L729 276L449 299Z" fill="#f2ef53" />
+    <path d="M77 510L230 478L264 638L107 670Z" fill="#e96e9d" />
+    <path d="M551 489L758 614L503 719Z" fill="#ed7653" />
+    <path
+      d="M509 152C527 111 592 96 606 124C622 158 542 173 544 130S615 65 660 91"
+      fill="none"
+      stroke="#bfa4c8"
+      stroke-width="3"
+    />
+    <path
+      d="M46 621C13 649 52 681 76 653S143 650 160 672"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="product-heading" viewBox="0 0 130 140">
+    <path d="M19 24L103 12L113 96L31 108Z" fill="#bfa4c8" />
+    <path
+      d="M14 85C40 36 74 45 68 80S99 107 117 69"
+      fill="none"
+      stroke="#18a593"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+  </symbol>
+  <symbol id="product-left" viewBox="0 0 150 200">
+    <circle cx="-7" cy="99" r="78" fill="#bfa4c8" />
+    <path
+      d="M-15 58L60 112M-22 76L51 131M-26 95L40 146"
+      stroke="#fffefb"
+      stroke-width="3"
+      opacity=".75"
+    />
+  </symbol>
+  <symbol id="product-right" viewBox="0 0 130 180">
+    <path d="M57 16L141 31L122 152L39 135Z" fill="#f2ef53" />
+    <path
+      d="M47 63C72 21 100 76 77 87S92 132 121 109"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="product-wave" viewBox="0 0 1440 84" preserveAspectRatio="none">
+    <path
+      d="M0 41C170 7 250 9 405 31S680 65 860 34S1180 6 1440 39V84H0Z"
+      fill="#f9f9f2"
+    />
+  </symbol>
+  <symbol id="section-wave" viewBox="0 0 1440 80" preserveAspectRatio="none">
+    <path
+      d="M0 36C190 80 325 0 530 28S802 74 1014 35S1266 9 1440 37V80H0Z"
+      fill="currentColor"
+    />
+  </symbol>
+  <symbol id="solve-heading" viewBox="0 0 150 150">
+    <path d="M39 11L113 28L95 112L20 91Z" fill="#f2ef53" />
+    <path d="M61 22C35 52 45 93 85 95" fill="none" stroke="#fffefb" stroke-width="3" />
+    <path
+      d="M97 53L133 22M100 69L141 35M106 80L143 51"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+  </symbol>
+  <symbol id="solve-left" viewBox="0 0 150 200">
+    <path d="M-22 12C24-3 88 21 92 65C98 113 65 172 17 181L-25 150Z" fill="#bfa4c8" />
+    <path
+      d="M12 35C-5 61 19 79 28 60S45 68 34 93"
+      fill="none"
+      stroke="#fffefb"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="solve-right" viewBox="0 0 150 220">
+    <path d="M53 10L154 54L93 168Z" fill="#78b6cb" />
+    <path
+      d="M65 75L138 105M58 88L131 119M52 101L123 131"
+      fill="none"
+      stroke="#f2ef53"
+      stroke-width="3"
+    />
+  </symbol>
+  <symbol id="solve-thread" viewBox="0 0 1440 1000">
+    <path
+      d="M1329 213C1374 180 1412 201 1380 227C1349 255 1311 264 1345 284C1385 309 1424 260 1458 293"
+      fill="none"
+      stroke="#18a593"
+      stroke-width="2.2"
+    />
+    <path
+      d="M-16 835C66 800 98 859 55 879S19 933 88 930"
+      fill="none"
+      stroke="#bfa4c8"
+      stroke-width="2.5"
+    />
+  </symbol>
+  <symbol id="time-icon" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="62" r="36" />
+    <path
+      d="M60 37L60 62L79 73M58 17L68 17M26 29L18 38M92 29L100 38M60 27V31M60 93V97M25 62H29M92 62H96"
+    />
+  </symbol>
+  <symbol id="time-motifs" viewBox="0 0 340 230">
+    <defs>
+      <pattern id="s2-dots-1" width="7" height="7" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#78b6cb" />
+      </pattern>
+    </defs>
+    <circle cx="82" cy="126" r="82" fill="url(#s2-dots-1)" />
+    <path
+      d="M123 15C177 12 216 54 214 109C212 165 176 200 121 198C68 197 29 160 31 106C32 52 70 17 123 15Z"
+      fill="#e96e9d"
+    />
+    <path d="M231 94L283 184L180 176Z" fill="#f2ef53" />
+    <path
+      d="M219 30L258 12M222 43L265 25M226 55L268 38"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+    <path
+      d="M200 157C220 125 247 145 228 163S243 193 275 172"
+      fill="none"
+      stroke="#bfa4c8"
+      stroke-width="2.7"
+      stroke-linecap="round"
+    />
+  </symbol>
+  <symbol id="work-edge" viewBox="0 0 110 320">
+    <path
+      d="M-20 5C167 58-46 88 30 145S117 227-10 302"
+      fill="none"
+      stroke="#bfa4c8"
+      stroke-width="2.5"
+    />
+  </symbol>
+  <symbol id="work-heading" viewBox="0 0 160 150">
+    <path d="M25 17L115 5L128 101L39 115Z" fill="#f2ef53" />
+    <path
+      d="M57 24C21 72 57 112 95 91"
+      fill="none"
+      stroke="#fffefb"
+      stroke-width="3"
+    />
+    <path
+      d="M103 53L150 20M109 67L156 34M115 81L158 49"
+      fill="none"
+      stroke="#78b6cb"
+      stroke-width="3"
+    />
+  </symbol>
+</svg>
