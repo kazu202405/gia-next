@@ -1,0 +1,3149 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <svg id="ink-filter" class="kv-filter-defs" width="0" height="0" aria-hidden="true">
+    <defs>
+      <filter
+        id="kv-marker-bold"
+        x="-4%"
+        y="-10%"
+        width="108%"
+        height="120%"
+        color-interpolation-filters="sRGB"
+      >
+        <feMorphology in="SourceAlpha" operator="dilate" radius="0.7" result="wide" />
+        <feFlood flood-color="#252b28" result="ink" />
+        <feComposite in="ink" in2="wide" operator="in" result="bold" />
+        <feMerge>
+          <feMergeNode in="bold" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+    </defs>
+  </svg>
+  <svg id="handwriting-time" class="lettering handwriting" data-write-duration="3519.00" data-glyph-count="7" viewBox="82 168 2030 477" width="2030" height="477">
+    <defs>
+      <mask
+        id="ink-mask-0"
+        maskUnits="userSpaceOnUse"
+        x="0"
+        y="0"
+        width="2154"
+        height="730"
+        style="mask-type: luminance"
+      >
+        <g
+          fill="none"
+          stroke="#fff"
+          stroke-width="28"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="180.00"
+            data-duration="38.08"
+            d="M399,189L401,200L396,229L396,241L391,253L389,276L379,313"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="218.08"
+            data-duration="23.08"
+            d="M395,244L408,242L417,237L445,227"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="241.16"
+            data-duration="31.86"
+            d="M304,298L373,258L391,253"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="273.02"
+            data-duration="38.92"
+            d="M189,287L186,318L182,329L178,351L178,362L176,363L168,415"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="311.94"
+            data-duration="62.48"
+            d="M185,321L197,318L222,296L246,280L258,280L258,293L237,379L235,399L232,402L230,410L228,411L227,429L222,445"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="374.42"
+            data-duration="61.76"
+            d="M235,399L247,397L297,370L389,326L410,317L418,316L422,312L429,309L465,296"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="436.17"
+            data-duration="75.44"
+            d="M420,315L424,330L422,364L420,367L417,404L404,497L394,539L384,565L370,590L345,617L331,626"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="511.62"
+            data-duration="30.60"
+            d="M422,364L435,362L458,353L511,338"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="542.22"
+            data-duration="23.08"
+            d="M178,362L190,363L218,350"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="565.30"
+            data-duration="44.40"
+            d="M281,443L313,420L351,398L395,377L408,372L420,370"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="609.69"
+            data-duration="43.22"
+            d="M228,412L223,412L212,416L169,443L132,470L103,496"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="652.92"
+            data-duration="23.08"
+            d="M319,460L336,481L350,493"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="721.00"
+            data-duration="107.83"
+            d="M717,253L752,219L767,208L784,199L790,197L800,197L805,201L808,209L798,382L794,488L789,536L787,540L783,542L773,539L754,519L741,500"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="828.83"
+            data-duration="44.44"
+            d="M590,260L594,253L610,239L619,238L624,244L625,253L620,284L617,292L617,305L613,318L609,323L607,340"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="873.27"
+            data-duration="24.52"
+            d="M702,245L703,277L701,287L701,304"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="897.79"
+            data-duration="24.52"
+            d="M731,267L753,257L764,254"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="922.30"
+            data-duration="70.37"
+            d="M618,288L608,285L603,286L590,292L586,296L575,299L571,305L563,332L563,347L559,350L554,370L543,429L538,477L537,526"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="992.67"
+            data-duration="24.52"
+            d="M616,307L626,305L641,295"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1017.19"
+            data-duration="24.52"
+            d="M728,308L773,282"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1041.70"
+            data-duration="24.52"
+            d="M563,346L569,347L576,344L597,326L609,323"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1066.22"
+            data-duration="24.52"
+            d="M567,343L568,341L569,343L567,343"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1090.73"
+            data-duration="31.35"
+            d="M636,372L632,410L630,460"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1122.08"
+            data-duration="47.37"
+            d="M636,380L648,377L662,364L675,356L686,355L691,358L694,369L693,409L691,421L689,423L690,430L688,448L684,448"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1169.45"
+            data-duration="24.52"
+            d="M633,410L644,410L670,396"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1193.97"
+            data-duration="24.52"
+            d="M692,411L706,407"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1218.48"
+            data-duration="24.52"
+            d="M653,442L677,426L689,423"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1288.00"
+            data-duration="86.95"
+            d="M850,345L859,344L901,327L916,325L930,313L943,312L968,302"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1374.95"
+            data-duration="52.45"
+            d="M945,286L934,300L931,313"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1427.41"
+            data-duration="58.17"
+            d="M915,325L913,337L905,354L905,364L908,367L924,367L926,369L934,369"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1485.58"
+            data-duration="52.45"
+            d="M962,343L949,351L937,363L934,369"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1538.03"
+            data-duration="115.52"
+            d="M926,369L922,379L915,386L905,401L897,419L898,435L905,441L921,442L943,436L963,427L1004,403"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1653.55"
+            data-duration="52.45"
+            d="M934,369L938,373L940,380L938,390L936,392"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1751.00"
+            data-duration="101.44"
+            d="M1187,194L1188,203L1177,271L1176,293L1172,301L1170,327L1165,354L1165,367L1161,379L1160,397L1152,447"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1852.44"
+            data-duration="62.80"
+            d="M1111,259L1114,267L1113,277L1104,302L1091,328L1089,329L1087,335L1063,375"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1915.24"
+            data-duration="37.57"
+            d="M1176,293L1189,291L1228,275"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1952.81"
+            data-duration="37.57"
+            d="M1123,324L1159,304L1172,302"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1990.37"
+            data-duration="37.57"
+            d="M1122,402L1149,381L1161,379"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="2027.94"
+            data-duration="37.57"
+            d="M1164,370L1177,369L1195,362L1200,362"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="2065.50"
+            data-duration="116.50"
+            d="M1005,520L1022,507L1066,482L1116,461L1149,451L1152,447L1168,446L1184,441L1239,430L1281,425L1297,425"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2227.00"
+            data-duration="140.04"
+            d="M1369,276L1389,278L1394,284L1394,293L1386,315L1376,334L1375,344L1359,361L1346,363L1328,377L1320,386L1315,396L1317,406L1327,406L1334,401L1355,374L1358,361"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2367.04"
+            data-duration="52.74"
+            d="M1457,312L1457,327"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2419.77"
+            data-duration="99.34"
+            d="M1451,331L1447,349L1424,392L1400,426L1371,460"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2519.11"
+            data-duration="99.89"
+            d="M1374,346L1387,345L1406,338L1437,331L1452,331L1456,327L1525,327"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2664.00"
+            data-duration="92.90"
+            d="M1679,202L1675,233L1665,281L1665,291L1659,309L1658,326L1647,386L1646,406"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2756.90"
+            data-duration="44.24"
+            d="M1664,296L1677,294L1719,274L1731,272"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2801.14"
+            data-duration="39.96"
+            d="M1735,255L1733,268L1731,271L1731,289"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2841.10"
+            data-duration="74.83"
+            d="M1586,282L1584,296L1573,325L1573,338L1584,337L1646,307L1660,305"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2915.94"
+            data-duration="56.03"
+            d="M1743,343L1747,356L1751,358L1763,378L1772,389L1787,404L1807,417"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2971.97"
+            data-duration="110.03"
+            d="M1572,397L1571,406L1562,431L1559,446L1560,448L1571,447L1641,413L1646,406L1659,404L1665,401L1747,356"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3127.00"
+            data-duration="154.01"
+            d="M1968,191L1970,199L1968,239L1964,247L1963,260L1956,288L1953,293L1953,314L1958,319L1957,344L1950,380L1939,414L1917,461L1903,483L1879,513L1857,534L1843,544"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3281.01"
+            data-duration="70.10"
+            d="M1967,241L1982,240L2036,225L2092,214"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3351.11"
+            data-duration="90.03"
+            d="M1793,312L1913,262L1951,249L1964,248"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3441.14"
+            data-duration="77.86"
+            d="M1953,293L1938,293L1928,302L1917,326L1915,346L1916,355L1918,358L1928,358L1941,336L1946,320L1954,316"
+            pathLength="1"
+          />
+        </g>
+        <rect
+          class="ink-complete"
+          x="0"
+          y="0"
+          width="2154"
+          height="730"
+          fill="#fff"
+          opacity="0"
+        />
+      </mask>
+    </defs>
+    <image
+      class="ink-image"
+      mask="url(#ink-mask-0)" href="../handwriting-time.webp"
+      width="2154"
+      height="730"
+    />
+  </svg>
+  <svg id="handwriting-judgment" class="lettering handwriting" data-write-duration="3056.00" data-glyph-count="6" viewBox="40 142 2088 495" width="2088" height="495">
+    <defs>
+      <mask
+        id="ink-mask-1"
+        maskUnits="userSpaceOnUse"
+        x="0"
+        y="0"
+        width="2153"
+        height="730"
+        style="mask-type: luminance"
+      >
+        <g
+          fill="none"
+          stroke="#fff"
+          stroke-width="28"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="180.00"
+            data-duration="117.25"
+            d="M438,162L440,168L440,188L424,345L403,506L386,599L382,610L377,611L369,608L352,583L344,567"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="297.25"
+            data-duration="70.07"
+            d="M222,230L217,279L217,300L215,303L215,326L211,337L210,387L206,398L206,420L201,466L202,474"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="367.32"
+            data-duration="41.67"
+            d="M300,223L232,299L226,301L217,300"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="408.99"
+            data-duration="26.69"
+            d="M150,274L152,279L179,313"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="435.69"
+            data-duration="29.11"
+            d="M215,325L230,322L279,297"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="464.80"
+            data-duration="33.77"
+            d="M368,281L351,322L347,339L347,352L342,363"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="498.57"
+            data-duration="28.99"
+            d="M151,372L194,342L211,338"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="527.56"
+            data-duration="40.12"
+            d="M210,385L226,382L280,352L310,338"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="567.68"
+            data-duration="26.69"
+            d="M347,348L357,345"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="594.37"
+            data-duration="55.63"
+            d="M206,399L189,403L142,433L95,467L60,497"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="695.00"
+            data-duration="62.55"
+            d="M766,190L731,226L697,265L695,273L703,282L708,293L711,333L705,344L697,373L680,408"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="757.55"
+            data-duration="57.37"
+            d="M628,215L624,244L624,262L626,264L621,274L621,297L619,299L619,306L617,309L616,338L612,351L614,358L612,364L611,391L607,422L608,436"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="814.92"
+            data-duration="23.60"
+            d="M671,221L639,259L626,264"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="838.52"
+            data-duration="29.55"
+            d="M857,234L828,249L794,270L788,275L786,282"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="868.07"
+            data-duration="23.21"
+            d="M564,268L571,280L578,284"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="891.28"
+            data-duration="23.21"
+            d="M597,261L586,279L578,284"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="914.50"
+            data-duration="70.12"
+            d="M522,289L506,431L504,473L506,474L520,470L544,453L592,426L607,424"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="984.62"
+            data-duration="27.11"
+            d="M551,348L571,332L600,313L617,310"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1011.73"
+            data-duration="23.21"
+            d="M621,297L636,294L652,287"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1034.94"
+            data-duration="30.34"
+            d="M786,282L773,285L750,303L725,326L711,330"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1065.29"
+            data-duration="73.36"
+            d="M786,282L793,295L793,330L787,419L776,520L765,579L759,599"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1138.65"
+            data-duration="23.21"
+            d="M614,358L634,354L659,342"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1161.86"
+            data-duration="31.92"
+            d="M612,355L598,360L566,400L544,423"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1193.79"
+            data-duration="23.21"
+            d="M609,413L623,411L653,399"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1262.00"
+            data-duration="46.73"
+            d="M1003,262L988,284L985,299"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1308.73"
+            data-duration="109.88"
+            d="M1030,286L1002,297L985,299L978,304L966,316L964,330L954,354L954,365L957,369L994,372L1001,378L1003,384L1002,397L994,411"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1418.61"
+            data-duration="60.53"
+            d="M884,351L950,318L966,316"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1479.14"
+            data-duration="46.73"
+            d="M1029,334L1026,335L997,362L994,372"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1525.87"
+            data-duration="141.13"
+            d="M980,372L977,385L952,418L937,449L935,456L935,471L938,478L945,482L966,482L998,470L1062,435L1100,409"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1712.00"
+            data-duration="93.26"
+            d="M1209,255L1223,251L1259,221L1288,203L1318,189L1335,189L1336,200L1311,307L1300,363L1299,382L1293,395L1292,416L1286,451L1286,464"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1805.26"
+            data-duration="50.38"
+            d="M1210,228L1208,248L1209,258L1205,267L1199,309L1189,403"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1855.63"
+            data-duration="79.83"
+            d="M1438,254L1436,267L1429,287L1428,300L1416,314L1413,333L1380,404L1358,445L1328,494L1300,533L1283,553"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1935.46"
+            data-duration="24.21"
+            d="M1233,304L1271,282"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1959.67"
+            data-duration="70.07"
+            d="M1427,302L1442,300L1472,292L1492,292L1502,295L1506,299L1508,305L1508,321L1498,358L1487,386L1459,444L1452,448L1447,448L1444,446L1441,435L1440,417"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="2029.74"
+            data-duration="24.21"
+            d="M1268,322L1236,345L1227,355"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="2053.95"
+            data-duration="26.69"
+            d="M1353,346L1375,331L1400,317L1416,315"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="2080.64"
+            data-duration="24.21"
+            d="M1299,381L1312,379L1324,373"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="2104.84"
+            data-duration="64.16"
+            d="M1075,516L1109,492L1159,462L1277,399L1293,396"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2214.00"
+            data-duration="179.97"
+            d="M1747,217L1739,261L1738,280L1731,291L1730,308L1724,334L1709,386L1701,407L1685,442L1667,471L1647,496L1635,508L1622,517"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2393.97"
+            data-duration="55.39"
+            d="M1738,280L1756,276L1783,264L1794,261"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2449.36"
+            data-duration="82.68"
+            d="M1622,289L1606,340L1601,368L1602,381L1606,381L1616,376"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2532.04"
+            data-duration="73.96"
+            d="M1650,336L1667,322L1705,299L1715,294L1731,291"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2651.00"
+            data-duration="99.22"
+            d="M1893,245L1967,216L1984,214L1985,217L1982,228L1977,236L1938,283L1889,347L1887,363"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2750.22"
+            data-duration="201.14"
+            d="M1849,408L1886,363L1902,360L1933,337L1967,319L2003,309L2020,309L2030,311L2037,315L2044,322L2047,328L2047,361L2045,371L2040,375L2040,377L2030,386L2013,389L1986,404L1962,420L1932,444L1900,478L1883,502L1875,520L1875,539L1884,541L1901,535L1925,518L1945,501L1972,474L1997,445L2022,410L2026,403L2030,386"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2951.35"
+            data-duration="34.72"
+            d="M1893,356L1887,360"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2986.08"
+            data-duration="34.72"
+            d="M1893,356L1894,354L1895,356L1893,356"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="3020.80"
+            data-duration="35.20"
+            d="M2045,370L2062,368L2086,359L2106,354"
+            pathLength="1"
+          />
+        </g>
+        <rect
+          class="ink-complete"
+          x="0"
+          y="0"
+          width="2153"
+          height="730"
+          fill="#fff"
+          opacity="0"
+        />
+      </mask>
+    </defs>
+    <image
+      class="ink-image"
+      mask="url(#ink-mask-1)" href="../handwriting-judgment.webp"
+      width="2153"
+      height="730"
+    />
+  </svg>
+  <svg id="handwriting-potential" class="lettering handwriting" data-write-duration="3519.00" data-glyph-count="7" viewBox="73 153 2007 423" width="2007" height="423">
+    <defs>
+      <mask
+        id="ink-mask-2"
+        maskUnits="userSpaceOnUse"
+        x="0"
+        y="0"
+        width="2154"
+        height="730"
+        style="mask-type: luminance"
+      >
+        <g
+          fill="none"
+          stroke="#fff"
+          stroke-width="28"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="180.00"
+            data-duration="124.32"
+            d="M94,312L104,311L119,306L216,268L291,244L307,243L311,242L311,240L315,238L350,231L394,225"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="304.32"
+            data-duration="138.14"
+            d="M310,242L314,261L311,303L294,442L278,540L274,545L264,542L252,529L236,502"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="442.46"
+            data-duration="49.88"
+            d="M167,356L165,372L166,380L164,381L163,395L163,425L165,440"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="0"
+            data-start="492.34"
+            data-duration="79.66"
+            d="M166,379L180,375L195,365L219,353L228,351L236,351L239,353L239,364L232,378L230,390L216,405L193,420"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="617.00"
+            data-duration="50.19"
+            d="M516,220L502,246L483,275L461,302L457,318L420,349"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="667.19"
+            data-duration="31.52"
+            d="M620,277L632,275L641,271L685,244L693,237"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="698.71"
+            data-duration="34.41"
+            d="M457,317L474,315L507,295L543,278"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="733.12"
+            data-duration="25.46"
+            d="M540,265L543,278L550,281L564,303"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="758.59"
+            data-duration="53.99"
+            d="M620,255L620,278L613,290L612,308L606,329L604,347L625,342L683,312"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="812.57"
+            data-duration="25.46"
+            d="M465,310L461,316"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="838.03"
+            data-duration="25.46"
+            d="M596,296L613,291"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="863.50"
+            data-duration="95.08"
+            d="M501,489L506,498L516,502L519,501L521,494L521,415L523,402L521,398L521,348L518,340L507,340L492,350L485,357L475,360L470,367L465,390L464,406L461,407L460,410L451,452L445,491L444,526"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="958.57"
+            data-duration="25.83"
+            d="M464,405L480,401L506,383L521,380"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="984.40"
+            data-duration="30.55"
+            d="M657,368L653,370L610,413L595,416"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1014.95"
+            data-duration="60.12"
+            d="M595,384L595,438L602,456L609,462L617,465L637,465L664,455L694,435L720,410"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1075.08"
+            data-duration="25.46"
+            d="M476,442L504,421L521,416"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="1"
+            data-start="1100.54"
+            data-duration="25.46"
+            d="M523,402L531,399"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1171.00"
+            data-duration="75.99"
+            d="M975,208L976,216L970,258L967,306L965,310L965,336L962,374L959,381L959,392L952,435L951,452"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1246.99"
+            data-duration="92.44"
+            d="M840,229L805,465L798,534L798,552"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1339.43"
+            data-duration="42.32"
+            d="M917,256L905,289L901,307L899,309L899,315L888,358"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1381.75"
+            data-duration="32.42"
+            d="M829,311L846,312L882,303L895,305L899,309"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1414.17"
+            data-duration="28.97"
+            d="M920,329L949,314L965,312"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1443.14"
+            data-duration="28.97"
+            d="M967,303L984,300L1013,288"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1472.11"
+            data-duration="36.05"
+            d="M799,336L769,375L754,398L752,406"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1508.16"
+            data-duration="28.97"
+            d="M903,406L916,397L939,386L959,382"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1537.13"
+            data-duration="28.97"
+            d="M962,374L981,371L1005,363"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="2"
+            data-start="1566.10"
+            data-duration="74.90"
+            d="M846,498L886,477L917,465L948,456L951,452L966,451L979,447L1034,437L1075,434"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1686.00"
+            data-duration="109.41"
+            d="M1185,282L1181,285L1169,302L1164,319L1145,335L1143,348L1138,362L1138,370L1141,375L1162,379L1176,392L1177,404L1175,411"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1795.41"
+            data-duration="54.07"
+            d="M1165,317L1167,318L1183,315L1211,303"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1849.49"
+            data-duration="54.07"
+            d="M1094,352L1130,337L1145,335"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1903.56"
+            data-duration="54.07"
+            d="M1213,345L1191,362L1169,385"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="3"
+            data-start="1957.64"
+            data-duration="133.36"
+            d="M1168,385L1168,387L1162,392L1148,411L1135,434L1132,445L1132,456L1133,459L1138,462L1153,462L1179,452L1212,435L1258,406"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2136.00"
+            data-duration="31.71"
+            d="M1425,173L1428,182L1428,193L1425,211L1418,231"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2167.71"
+            data-duration="79.53"
+            d="M1317,292L1336,286L1366,272L1380,270L1382,265L1439,242L1495,223L1532,215"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2247.24"
+            data-duration="101.93"
+            d="M1380,270L1385,287L1380,314L1358,374L1336,416L1320,440L1290,478L1255,514L1221,544"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2349.17"
+            data-duration="66.00"
+            d="M1464,316L1462,334L1454,356L1444,376L1423,409L1412,422L1407,440L1378,465"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2415.17"
+            data-duration="54.09"
+            d="M1494,367L1501,377L1504,388L1511,390L1524,406L1560,441L1576,452L1587,457"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2469.26"
+            data-duration="47.31"
+            d="M1408,438L1415,439L1425,436L1444,423L1504,388"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2516.57"
+            data-duration="31.71"
+            d="M1414,433L1408,437"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="4"
+            data-start="2548.29"
+            data-duration="31.71"
+            d="M1414,433L1415,431L1416,433L1414,433"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2625.00"
+            data-duration="55.50"
+            d="M1846,209L1846,222L1834,284"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2680.50"
+            data-duration="48.12"
+            d="M1888,213L1877,263"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2728.62"
+            data-duration="126.64"
+            d="M1761,269L1759,305L1754,312L1752,334L1739,380L1724,421L1713,445L1699,472L1681,499"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2855.26"
+            data-duration="78.73"
+            d="M1663,295L1656,316L1635,361L1628,382L1628,394L1642,390L1645,386"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2933.98"
+            data-duration="60.89"
+            d="M1676,348L1686,340L1702,331L1730,318L1740,314L1754,312"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="5"
+            data-start="2994.88"
+            data-duration="48.12"
+            d="M1759,303L1776,301L1802,291"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3088.00"
+            data-duration="79.56"
+            d="M2006,242L2007,248L2002,262L1977,302L1959,324L1955,336L1956,339L1924,367L1907,386"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3167.56"
+            data-duration="42.87"
+            d="M1941,271L1967,253L1989,242L2005,240L2006,242"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3210.43"
+            data-duration="37.73"
+            d="M2006,242L2001,246"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3248.16"
+            data-duration="37.73"
+            d="M2001,246L1999,247L2001,248L2001,246"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3285.88"
+            data-duration="157.67"
+            d="M1956,339L1968,339L1987,330L2005,324L2025,320L2037,320L2047,322L2056,329L2059,344L2057,357L2045,388L2042,394L2035,399L2031,414L2011,443L1983,472L1963,487L1952,492L1944,493L1937,491L1934,486L1936,467L1946,451L1966,430L1993,410L2014,399L2031,396L2036,398"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3443.55"
+            data-duration="37.73"
+            d="M1962,334L1957,339"
+            pathLength="1"
+          />
+          <path
+            class="ink-stroke"
+            data-glyph="6"
+            data-start="3481.27"
+            data-duration="37.73"
+            d="M1962,334L1963,332L1964,334L1962,334"
+            pathLength="1"
+          />
+        </g>
+        <rect
+          class="ink-complete"
+          x="0"
+          y="0"
+          width="2154"
+          height="730"
+          fill="#fff"
+          opacity="0"
+        />
+      </mask>
+    </defs>
+    <image
+      class="ink-image"
+      mask="url(#ink-mask-2)" href="../handwriting-potential.webp"
+      width="2154"
+      height="730"
+    />
+  </svg>
+  <svg id="hero-collage" class="art-svg" viewBox="0 0 1440 980" role="img" aria-label="◯△■でひろがるコラージュの抽象コラージュ">
+    <defs>
+      <pattern id="kv22-yellow-dots" width="9" height="9" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1.35" fill="#e6dc3a" />
+      </pattern>
+    </defs>
+    <g
+      id="KV-22-01"
+      data-piece-id="KV-22-01"
+      data-name="赤線の指定範囲に敷く黄色ドット"
+      data-edit-info="中心x=300,y=250,半径590、左上は画面外"
+    >
+      <circle cx="300" cy="250" r="590" fill="url(#kv22-yellow-dots)" />
+    </g>
+    <defs>
+      <filter
+        id="paper"
+        x="-4%"
+        y="-4%"
+        width="108%"
+        height="108%"
+        color-interpolation-filters="sRGB"
+      >
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".65"
+          numOctaves="3"
+          seed="23"
+          result="n"
+        />
+        <feColorMatrix in="n" type="saturate" values="0" result="gray" />
+        <feComponentTransfer in="gray" result="soft">
+          <feFuncA type="linear" slope=".16" />
+        </feComponentTransfer>
+        <feBlend in="SourceGraphic" in2="soft" mode="multiply" />
+        <feComposite in2="SourceGraphic" operator="in" />
+      </filter>
+      <filter id="chalk" x="-8%" y="-8%" width="116%" height="116%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".18"
+          numOctaves="3"
+          seed="7"
+          result="n"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="n"
+          scale="2"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+      <pattern
+        id="dots-18a593"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#18a593" />
+        <circle cx="6" cy="6" r="1.1" fill="#18a593" />
+      </pattern>
+      <pattern
+        id="dots-298dc8"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#298dc8" />
+        <circle cx="6" cy="6" r="1.1" fill="#298dc8" />
+      </pattern>
+      <pattern
+        id="dots-78b6cb"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#78b6cb" />
+        <circle cx="6" cy="6" r="1.1" fill="#78b6cb" />
+      </pattern>
+      <pattern
+        id="dots-f2ef53"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#f2ef53" />
+        <circle cx="6" cy="6" r="1.1" fill="#f2ef53" />
+      </pattern>
+      <pattern
+        id="dots-bfa4c8"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#bfa4c8" />
+        <circle cx="6" cy="6" r="1.1" fill="#bfa4c8" />
+      </pattern>
+      <pattern
+        id="dots-e96e9d"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#e96e9d" />
+        <circle cx="6" cy="6" r="1.1" fill="#e96e9d" />
+      </pattern>
+      <pattern
+        id="dots-f3ad23"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#f3ad23" />
+        <circle cx="6" cy="6" r="1.1" fill="#f3ad23" />
+      </pattern>
+      <pattern
+        id="dots-ed7653"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#ed7653" />
+        <circle cx="6" cy="6" r="1.1" fill="#ed7653" />
+      </pattern>
+      <pattern
+        id="dots-8fbf71"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#8fbf71" />
+        <circle cx="6" cy="6" r="1.1" fill="#8fbf71" />
+      </pattern>
+      <pattern
+        id="dots-fffefb"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#fffefb" />
+        <circle cx="6" cy="6" r="1.1" fill="#fffefb" />
+      </pattern>
+      <pattern
+        id="dots-252b28"
+        width="8"
+        height="8"
+        patternUnits="userSpaceOnUse"
+        patternTransform="rotate(12)"
+      >
+        <circle cx="2" cy="2" r="1.1" fill="#252b28" />
+        <circle cx="6" cy="6" r="1.1" fill="#252b28" />
+      </pattern>
+    </defs>
+    <g
+      class="motif-entry"
+      data-motion-id="G-01"
+      data-motion-rank="11"
+      data-enter-delay="904"
+      style="
+        --entry-delay: 904ms;
+        --float-duration: 12s;
+        --float-x: -9px;
+        --float-y: 16px;
+        --float-turn: -1.4deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-01"
+          class="piece"
+          transform="translate(865.3647 311.2353) rotate(-15) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-01"
+          data-name="円｜空色の網点の地"
+          data-edit-info="x=865.3647, y=311.2353, 回転=-15°, 色=#78b6cb"
+        >
+          <title>G-01 円｜空色の網点の地</title>
+          <clipPath id="clip-G-01">
+            <path
+              d="M240.2 0.0C391.0 -2.0 498.0 111.6 495.0 247.3C493.0 388.0 375.4 487.0 224.6 485.0C73.8 483.0 -27.0 378.3 -25.0 237.7C-24.0 97.0 89.4 -1.0 240.2 0.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-01)">
+            <path
+              d="M-80-80H650V850H-80Z"
+              fill="url(#dots-78b6cb)"
+              style="color: #78b6cb"
+              opacity=".47"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-02"
+      data-motion-rank="14"
+      data-enter-delay="1101"
+      style="
+        --entry-delay: 1101ms;
+        --float-duration: 13s;
+        --float-x: 12px;
+        --float-y: 20px;
+        --float-turn: -2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-02"
+          class="piece"
+          transform="translate(923.7059 522.4706) rotate(-18) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-02"
+          data-name="三角｜ブルーの斜めに伸びる面"
+          data-edit-info="x=923.7059, y=522.4706, 回転=-18°, 色=#298dc8"
+        >
+          <title>G-02 三角｜ブルーの斜めに伸びる面</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M145.2 -20.0Q155.2 -22.0 161.9 -15.0L316.0 279.0Q319.0 286.0 310.0 286.0Q148.5 282.0 -14.0 286.0Q-22.0 286.0 -19.0 280.0L138.4 -16.0Q141.8 -19.0 145.2 -20.0Z"
+            fill="#298dc8"
+          />
+          <clipPath id="clip-G-02">
+            <path
+              d="M145.2 -20.0Q155.2 -22.0 161.9 -15.0L316.0 279.0Q319.0 286.0 310.0 286.0Q148.5 282.0 -14.0 286.0Q-22.0 286.0 -19.0 280.0L138.4 -16.0Q141.8 -19.0 145.2 -20.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-02)">
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-180 -80C-184 35 -158 115 -165 185S-149 280 -140 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.41"
+              opacity="0.69"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-156 -80C-160 35 -134 115 -141 185S-125 280 -116 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.88"
+              opacity="0.72"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-132 -80C-136 35 -110 115 -117 185S-101 280 -92 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.89"
+              opacity="0.65"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-108 -80C-112 35 -86 115 -93 185S-77 280 -68 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.79"
+              opacity="0.67"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-84 -80C-88 35 -62 115 -69 185S-53 280 -44 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.85"
+              opacity="0.66"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-60 -80C-64 35 -38 115 -45 185S-29 280 -20 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.42"
+              opacity="0.67"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-36 -80C-40 35 -14 115 -21 185S-5 280 4 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.14"
+              opacity="0.69"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-12 -80C-16 35 10 115 3 185S19 280 28 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.69"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M12 -80C8 35 34 115 27 185S43 280 52 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.22"
+              opacity="0.71"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M36 -80C32 35 58 115 51 185S67 280 76 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.44"
+              opacity="0.61"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M60 -80C56 35 82 115 75 185S91 280 100 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.00"
+              opacity="0.71"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M84 -80C80 35 106 115 99 185S115 280 124 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.79"
+              opacity="0.67"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M108 -80C104 35 130 115 123 185S139 280 148 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.54"
+              opacity="0.55"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M132 -80C128 35 154 115 147 185S163 280 172 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.03"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M156 -80C152 35 178 115 171 185S187 280 196 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.24"
+              opacity="0.59"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M180 -80C176 35 202 115 195 185S211 280 220 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.59"
+              opacity="0.70"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M204 -80C200 35 226 115 219 185S235 280 244 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.02"
+              opacity="0.70"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M228 -80C224 35 250 115 243 185S259 280 268 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.77"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M252 -80C248 35 274 115 267 185S283 280 292 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.37"
+              opacity="0.68"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M276 -80C272 35 298 115 291 185S307 280 316 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.52"
+              opacity="0.72"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M300 -80C296 35 322 115 315 185S331 280 340 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.56"
+              opacity="0.57"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M324 -80C320 35 346 115 339 185S355 280 364 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.44"
+              opacity="0.70"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M348 -80C344 35 370 115 363 185S379 280 388 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.79"
+              opacity="0.62"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M372 -80C368 35 394 115 387 185S403 280 412 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.85"
+              opacity="0.55"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M396 -80C392 35 418 115 411 185S427 280 436 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.18"
+              opacity="0.65"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M420 -80C416 35 442 115 435 185S451 280 460 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.67"
+              opacity="0.55"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M444 -80C440 35 466 115 459 185S475 280 484 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.21"
+              opacity="0.72"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M468 -80C464 35 490 115 483 185S499 280 508 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="5.47"
+              opacity="0.63"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M492 -80C488 35 514 115 507 185S523 280 532 420"
+              fill="none"
+              stroke="#78b6cb"
+              stroke-width="4.94"
+              opacity="0.65"
+              stroke-linecap="round"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-03"
+      data-motion-rank="18"
+      data-enter-delay="1364"
+      style="
+        --entry-delay: 1364ms;
+        --float-duration: 11s;
+        --float-x: 11px;
+        --float-y: 18px;
+        --float-turn: 1.8deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-03"
+          class="piece"
+          transform="translate(1138.9647 118.1059) rotate(23) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-03"
+          data-name="円｜青緑の上方へ向く面"
+          data-edit-info="x=1138.9647, y=118.1059, 回転=23°, 色=#18a593"
+        >
+          <title>G-03 円｜青緑の上方へ向く面</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M119.5 0.0C192.0 -2.0 245.0 57.5 242.0 127.5C240.0 200.0 184.5 252.0 112.0 250.0C39.5 248.0 -10.0 195.0 -8.0 122.5C-7.0 50.0 47.0 -1.0 119.5 0.0Z"
+            fill="#18a593"
+          />
+          <clipPath id="clip-G-03">
+            <path
+              d="M119.5 0.0C192.0 -2.0 245.0 57.5 242.0 127.5C240.0 200.0 184.5 252.0 112.0 250.0C39.5 248.0 -10.0 195.0 -8.0 122.5C-7.0 50.0 47.0 -1.0 119.5 0.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-03)">
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-40 -40C-48 70 -32 180 -42 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.48"
+              opacity="0.71"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M12 -40C4 70 20 180 10 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.94"
+              opacity="0.56"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M64 -40C56 70 72 180 62 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.97"
+              opacity="0.65"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M116 -40C108 70 124 180 114 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.14"
+              opacity="0.71"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M168 -40C160 70 176 180 166 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.36"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M220 -40C212 70 228 180 218 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.52"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M272 -40C264 70 280 180 270 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.22"
+              opacity="0.66"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M324 -40C316 70 332 180 322 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.93"
+              opacity="0.62"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M376 -40C368 70 384 180 374 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.89"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 -20C80 -13 210 -25 400 -17"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.92"
+              opacity="0.56"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 38C80 45 210 33 400 41"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.46"
+              opacity="0.61"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 96C80 103 210 91 400 99"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.20"
+              opacity="0.71"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 154C80 161 210 149 400 157"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.74"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 212C80 219 210 207 400 215"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.68"
+              opacity="0.60"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 270C80 277 210 265 400 273"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.29"
+              opacity="0.55"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 328C80 335 210 323 400 331"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.56"
+              opacity="0.53"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 386C80 393 210 381 400 389"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.66"
+              opacity="0.62"
+              stroke-linecap="round"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-04"
+      data-motion-rank="17"
+      data-enter-delay="1298"
+      style="
+        --entry-delay: 1298ms;
+        --float-duration: 14s;
+        --float-x: -10px;
+        --float-y: 17px;
+        --float-turn: -1.6deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-04"
+          class="piece"
+          transform="translate(1129.9118 446.0235) rotate(-18) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-04"
+          data-name="四角｜ピンクの切り込んだ面"
+          data-edit-info="x=1129.9118, y=446.0235, 回転=-18°, 色=#e96e9d"
+        >
+          <title>G-04 四角｜ピンクの切り込んだ面</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M-8.0 1.0Q86.1 -3.0 202.0 0.0Q207.0 0.0 206.0 5.0L204.0 211.0Q205.0 216.0 200.0 215.0Q92.6 213.0 -9.0 215.0Q-14.0 215.0 -12.0 210.0L-11.0 5.0Q-12.0 1.0 -8.0 1.0Z"
+            fill="#e96e9d"
+          />
+          <clipPath id="clip-G-04">
+            <path
+              d="M-8.0 1.0Q86.1 -3.0 202.0 0.0Q207.0 0.0 206.0 5.0L204.0 211.0Q205.0 216.0 200.0 215.0Q92.6 213.0 -9.0 215.0Q-14.0 215.0 -12.0 210.0L-11.0 5.0Q-12.0 1.0 -8.0 1.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-04)">
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-40 71C54 10 174 51 146 159S40 244 74 344S211 396 215 441"
+              fill="none"
+              stroke="#bfa4c8"
+              stroke-width="3.55"
+              opacity="0.56"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-16-50C121 18 219 90 202 199S89 296 127 432"
+              fill="none"
+              stroke="#bfa4c8"
+              stroke-width="3.01"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-05"
+      data-motion-rank="15"
+      data-enter-delay="1167"
+      style="
+        --entry-delay: 1167ms;
+        --float-duration: 10s;
+        --float-x: -8px;
+        --float-y: 14px;
+        --float-turn: 1.2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-05"
+          class="piece"
+          transform="translate(912.6412 256.9176) rotate(-15) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-05"
+          data-name="円｜黄色の大きな弧"
+          data-edit-info="x=912.6412, y=256.9176, 回転=-15°, 色=#f2ef53"
+        >
+          <title>G-05 円｜黄色の大きな弧</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M87.4 55.0C157.0 53.0 208.0 110.2 205.0 177.4C203.0 247.0 149.8 297.0 80.2 295.0C10.6 293.0 -37.0 242.2 -35.0 172.6C-34.0 103.0 17.8 54.0 87.4 55.0Z"
+            fill="#f2ef53"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-07"
+      data-motion-rank="13"
+      data-enter-delay="1035"
+      style="
+        --entry-delay: 1035ms;
+        --float-duration: 11s;
+        --float-x: -11px;
+        --float-y: 18px;
+        --float-turn: -1.8deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-07"
+          class="piece"
+          transform="translate(1264.7 727.6706) rotate(14) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-07"
+          data-name="三角｜オレンジの底の面"
+          data-edit-info="x=1264.7, y=727.6706, 回転=14°, 色=#f3ad23"
+        >
+          <title>G-07 三角｜オレンジの底の面</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M69.3 -4.0Q74.4 -6.0 77.8 1.0L156.0 139.0Q159.0 146.0 150.0 146.0Q71.0 142.0 -9.0 146.0Q-17.0 146.0 -14.0 140.0L65.9 0.0Q67.6 -3.0 69.3 -4.0Z"
+            fill="#f3ad23"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-08"
+      data-motion-rank="19"
+      data-enter-delay="1430"
+      style="
+        --entry-delay: 1430ms;
+        --float-duration: 13s;
+        --float-x: -12px;
+        --float-y: 20px;
+        --float-turn: -2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-08"
+          class="piece"
+          transform="translate(1339.1353 345.4353) rotate(15) scale(1.005882)"
+          opacity="1"
+          data-piece-id="G-08"
+          data-name="四角｜若草の折れ"
+          data-edit-info="x=1339.1353, y=345.4353, 回転=15°, 色=#8fbf71"
+        >
+          <title>G-08 四角｜若草の折れ</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M-3.0 1.0Q47.0 -3.0 109.0 0.0Q114.0 0.0 113.0 5.0L111.0 116.0Q112.0 121.0 107.0 120.0Q50.6 118.0 -4.0 120.0Q-9.0 120.0 -7.0 115.0L-6.0 5.0Q-7.0 1.0 -3.0 1.0Z"
+            fill="#8fbf71"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-12"
+      data-motion-rank="5"
+      data-enter-delay="509"
+      style="
+        --entry-delay: 509ms;
+        --float-duration: 10s;
+        --float-x: -8px;
+        --float-y: 14px;
+        --float-turn: -1.2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-12"
+          class="piece"
+          transform="translate(-85 416) rotate(-8) scale(0.93)"
+          opacity="1"
+          data-piece-id="G-12"
+          data-name="円｜左端の大きな空色の網点"
+          data-edit-info="x=-85, y=416, 回転=-8°, 色=#78b6cb"
+        >
+          <title>G-12 円｜左端の大きな空色の網点</title>
+          <clipPath id="clip-G-12">
+            <path
+              d="M66.3 3.0C133.6 1.0 183.0 81.2 180.0 176.4C178.0 275.0 126.6 345.0 59.4 343.0C-7.9 341.0 -54.0 268.2 -52.0 169.6C-51.0 71.0 -1.0 2.0 66.3 3.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-12)">
+            <path
+              d="M-80-80H650V850H-80Z"
+              fill="url(#dots-78b6cb)"
+              style="color: #78b6cb"
+              opacity=".47"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-13"
+      data-motion-rank="4"
+      data-enter-delay="443"
+      style="
+        --entry-delay: 443ms;
+        --float-duration: 13s;
+        --float-x: 12px;
+        --float-y: 20px;
+        --float-turn: -2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-13"
+          class="piece"
+          transform="translate(292 840.0) rotate(34) scale(0.82)"
+          opacity="1"
+          data-piece-id="G-13"
+          data-name="四角｜左下へ伸びるライラックの帯"
+          data-edit-info="C19: 下方向へ55px"
+        >
+          <title>G-13 四角｜左下へ伸びるライラックの帯</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M-1.0 1.0Q45.4 -3.0 103.0 0.0Q108.0 0.0 107.0 5.0L105.0 108.0Q106.0 113.0 101.0 112.0Q48.8 110.0 -2.0 112.0Q-7.0 112.0 -5.0 107.0L-4.0 5.0Q-5.0 1.0 -1.0 1.0Z"
+            fill="#bfa4c8"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-14"
+      data-motion-rank="1"
+      data-enter-delay="246"
+      style="
+        --entry-delay: 246ms;
+        --float-duration: 12s;
+        --float-x: -9px;
+        --float-y: 16px;
+        --float-turn: -1.4deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-14"
+          class="piece"
+          transform="translate(49 891.0) rotate(-18) scale(0.95)"
+          opacity="1"
+          data-piece-id="G-14"
+          data-name="円｜左下のコーラルの大面"
+          data-edit-info="C19: 下方向へ55px"
+        >
+          <title>G-14 円｜左下のコーラルの大面</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M95.1 -4.0C156.0 -6.0 201.0 44.3 198.0 103.1C196.0 164.0 149.7 208.0 88.8 206.0C27.9 204.0 -14.0 159.8 -12.0 98.9C-11.0 38.0 34.2 -5.0 95.1 -4.0Z"
+            fill="#ed7653"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-15"
+      data-motion-rank="3"
+      data-enter-delay="377"
+      style="
+        --entry-delay: 377ms;
+        --float-duration: 11s;
+        --float-x: -11px;
+        --float-y: 18px;
+        --float-turn: 1.8deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-15"
+          class="piece"
+          transform="translate(252 964.0) rotate(-13) scale(0.83)"
+          opacity="1"
+          data-piece-id="G-15"
+          data-name="三角｜左下端の黄色い断片"
+          data-edit-info="C19: 下方向へ35px"
+        >
+          <title>G-15 三角｜左下端の黄色い断片</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M83.0 -7.0Q89.0 -9.0 93.0 -2.0L185.0 136.0Q188.0 143.0 179.0 143.0Q85.0 139.0 -10.0 143.0Q-18.0 143.0 -15.0 137.0L79.0 -3.0Q81.0 -6.0 83.0 -7.0Z"
+            fill="#f2ef53"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-16"
+      data-motion-rank="8"
+      data-enter-delay="706"
+      style="
+        --entry-delay: 706ms;
+        --float-duration: 11s;
+        --float-x: 11px;
+        --float-y: 18px;
+        --float-turn: -1.8deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-16"
+          class="piece"
+          transform="translate(602 795.0) rotate(-19) scale(0.76)"
+          opacity="1"
+          data-piece-id="G-16"
+          data-name="四角｜中央へ橋渡しするライラック"
+          data-edit-info="C19: 下方向へ80px"
+        >
+          <title>G-16 四角｜中央へ橋渡しするライラック</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M-4.0 1.0Q77.5 -3.0 178.0 0.0Q183.0 0.0 182.0 5.0L180.0 186.0Q181.0 191.0 176.0 190.0Q83.2 188.0 -5.0 190.0Q-10.0 190.0 -8.0 185.0L-7.0 5.0Q-8.0 1.0 -4.0 1.0Z"
+            fill="#bfa4c8"
+          />
+          <clipPath id="clip-G-16">
+            <path
+              d="M-4.0 1.0Q77.5 -3.0 178.0 0.0Q183.0 0.0 182.0 5.0L180.0 186.0Q181.0 191.0 176.0 190.0Q83.2 188.0 -5.0 190.0Q-10.0 190.0 -8.0 185.0L-7.0 5.0Q-8.0 1.0 -4.0 1.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-16)">
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-180 -80C-184 35 -158 115 -165 185S-149 280 -140 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.23"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-156 -80C-160 35 -134 115 -141 185S-125 280 -116 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.54"
+              opacity="0.70"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-132 -80C-136 35 -110 115 -117 185S-101 280 -92 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.58"
+              opacity="0.59"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-108 -80C-112 35 -86 115 -93 185S-77 280 -68 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.65"
+              opacity="0.60"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-84 -80C-88 35 -62 115 -69 185S-53 280 -44 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.01"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-60 -80C-64 35 -38 115 -45 185S-29 280 -20 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.21"
+              opacity="0.55"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-36 -80C-40 35 -14 115 -21 185S-5 280 4 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.97"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-12 -80C-16 35 10 115 3 185S19 280 28 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.48"
+              opacity="0.67"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M12 -80C8 35 34 115 27 185S43 280 52 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.79"
+              opacity="0.53"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M36 -80C32 35 58 115 51 185S67 280 76 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.96"
+              opacity="0.63"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M60 -80C56 35 82 115 75 185S91 280 100 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.54"
+              opacity="0.68"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M84 -80C80 35 106 115 99 185S115 280 124 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.63"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M108 -80C104 35 130 115 123 185S139 280 148 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.34"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M132 -80C128 35 154 115 147 185S163 280 172 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.01"
+              opacity="0.56"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M156 -80C152 35 178 115 171 185S187 280 196 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.24"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M180 -80C176 35 202 115 195 185S211 280 220 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.27"
+              opacity="0.60"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M204 -80C200 35 226 115 219 185S235 280 244 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.12"
+              opacity="0.57"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M228 -80C224 35 250 115 243 185S259 280 268 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.52"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M252 -80C248 35 274 115 267 185S283 280 292 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.45"
+              opacity="0.68"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M276 -80C272 35 298 115 291 185S307 280 316 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.98"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M300 -80C296 35 322 115 315 185S331 280 340 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.98"
+              opacity="0.70"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M324 -80C320 35 346 115 339 185S355 280 364 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.49"
+              opacity="0.60"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M348 -80C344 35 370 115 363 185S379 280 388 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.48"
+              opacity="0.59"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M372 -80C368 35 394 115 387 185S403 280 412 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.57"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M396 -80C392 35 418 115 411 185S427 280 436 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.44"
+              opacity="0.72"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M420 -80C416 35 442 115 435 185S451 280 460 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="5.12"
+              opacity="0.61"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M444 -80C440 35 466 115 459 185S475 280 484 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.83"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M468 -80C464 35 490 115 483 185S499 280 508 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.93"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M492 -80C488 35 514 115 507 185S523 280 532 420"
+              fill="none"
+              stroke="#fffefb"
+              stroke-width="4.77"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-17"
+      data-motion-rank="10"
+      data-enter-delay="838"
+      style="
+        --entry-delay: 838ms;
+        --float-duration: 10s;
+        --float-x: 8px;
+        --float-y: 14px;
+        --float-turn: -1.2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-17"
+          class="piece"
+          transform="translate(678 668.0) rotate(17) scale(0.66)"
+          opacity="1"
+          data-piece-id="G-17"
+          data-name="三角｜中央下のコーラルの切り紙"
+          data-edit-info="C19: 下方向へ80px"
+        >
+          <title>G-17 三角｜中央下のコーラルの切り紙</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M65.5 -5.0Q70.0 -7.0 73.0 0.0L142.0 158.0Q145.0 165.0 136.0 165.0Q67.0 161.0 -3.0 165.0Q-11.0 165.0 -8.0 159.0L62.5 -1.0Q64.0 -4.0 65.5 -5.0Z"
+            fill="#ed7653"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-18"
+      data-motion-rank="12"
+      data-enter-delay="969"
+      style="
+        --entry-delay: 969ms;
+        --float-duration: 14s;
+        --float-x: 10px;
+        --float-y: 17px;
+        --float-turn: 1.6deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-18"
+          class="piece"
+          transform="translate(650 164) rotate(-16) scale(0.42)"
+          opacity="1"
+          data-piece-id="G-18"
+          data-name="円｜コピー上のレモン色の小片"
+          data-edit-info="x=650, y=164, 回転=-16°, 色=#f2ef53"
+        >
+          <title>G-18 円｜コピー上のレモン色の小片</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M52.2 -5.0C87.0 -7.0 114.0 22.6 111.0 56.2C109.0 91.0 83.4 117.0 48.6 115.0C13.8 113.0 -11.0 88.6 -9.0 53.8C-8.0 19.0 17.4 -6.0 52.2 -5.0Z"
+            fill="#f2ef53"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-19"
+      data-motion-rank="0"
+      data-enter-delay="180"
+      style="
+        --entry-delay: 180ms;
+        --float-duration: 10s;
+        --float-x: 8px;
+        --float-y: 14px;
+        --float-turn: 1.2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-19"
+          class="piece"
+          transform="translate(-47 945) rotate(12) scale(0.9)"
+          opacity="1"
+          data-piece-id="G-19"
+          data-name="円｜左下の青緑の切り紙"
+          data-edit-info="x=-47, y=945, 回転=12°, 色=#18a593"
+        >
+          <title>G-19 円｜左下の青緑の切り紙</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M79.8 0.0C132.0 -2.0 171.0 39.1 168.0 86.7C166.0 136.0 126.6 172.0 74.4 170.0C22.2 168.0 -14.0 132.6 -12.0 83.3C-11.0 34.0 27.6 -1.0 79.8 0.0Z"
+            fill="#18a593"
+          />
+          <clipPath id="clip-G-19">
+            <path
+              d="M79.8 0.0C132.0 -2.0 171.0 39.1 168.0 86.7C166.0 136.0 126.6 172.0 74.4 170.0C22.2 168.0 -14.0 132.6 -12.0 83.3C-11.0 34.0 27.6 -1.0 79.8 0.0Z"
+            />
+          </clipPath>
+          <g clip-path="url(#clip-G-19)">
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-40 -40C-48 70 -32 180 -42 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.78"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M12 -40C4 70 20 180 10 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.72"
+              opacity="0.69"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M64 -40C56 70 72 180 62 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.93"
+              opacity="0.62"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M116 -40C108 70 124 180 114 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.73"
+              opacity="0.59"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M168 -40C160 70 176 180 166 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.63"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M220 -40C212 70 228 180 218 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.78"
+              opacity="0.64"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M272 -40C264 70 280 180 270 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.38"
+              opacity="0.60"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M324 -40C316 70 332 180 322 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.84"
+              opacity="0.61"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M376 -40C368 70 384 180 374 360"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="4.06"
+              opacity="0.71"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 -20C80 -13 210 -25 400 -17"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.94"
+              opacity="0.54"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 38C80 45 210 33 400 41"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.18"
+              opacity="0.58"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 96C80 103 210 91 400 99"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.46"
+              opacity="0.66"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 154C80 161 210 149 400 157"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.93"
+              opacity="0.63"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 212C80 219 210 207 400 215"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.74"
+              opacity="0.63"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 270C80 277 210 265 400 273"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.13"
+              opacity="0.63"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 328C80 335 210 323 400 331"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.31"
+              opacity="0.60"
+              stroke-linecap="round"
+            />
+            <path
+              class="texture" filter="url(#chalk)"
+              d="M-50 386C80 393 210 381 400 389"
+              fill="none"
+              stroke="#8fbf71"
+              stroke-width="3.11"
+              opacity="0.65"
+              stroke-linecap="round"
+            />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-22"
+      data-motion-rank="6"
+      data-enter-delay="575"
+      style="
+        --entry-delay: 575ms;
+        --float-duration: 12s;
+        --float-x: 9px;
+        --float-y: 16px;
+        --float-turn: 1.4deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          id="G-22"
+          class="piece"
+          transform="translate(414 900.0) rotate(-12) scale(1.13)"
+          opacity="1"
+          data-piece-id="G-22"
+          data-name="四角｜左下から中央へ続く空色の面"
+          data-edit-info="C19: 下方向へ35px"
+        >
+          <title>G-22 四角｜左下から中央へ続く空色の面</title>
+          <path
+            class="base" filter="url(#paper)"
+            d="M-5.0 1.0Q72.0 -3.0 167.0 0.0Q172.0 0.0 171.0 5.0L169.0 176.0Q170.0 181.0 165.0 180.0Q77.4 178.0 -6.0 180.0Q-11.0 180.0 -9.0 175.0L-8.0 5.0Q-9.0 1.0 -5.0 1.0Z"
+            fill="#78b6cb"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-10"
+      data-motion-rank="16"
+      data-enter-delay="1233"
+      style="
+        --entry-delay: 1233ms;
+        --float-duration: 12s;
+        --float-x: 9px;
+        --float-y: 16px;
+        --float-turn: -1.4deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          class="mark"
+          id="G-10"
+          data-piece-id="G-10"
+          data-name="ピンクの上へ走る線"
+          data-edit-info="線幅=4.0235, 色=#e96e9d"
+        >
+          <title>G-10 ピンクの上へ走る線</title>
+          <path
+            class="texture" filter="url(#chalk)"
+            d="M1056.4824 374.6059C1018.2588 319.2824 1053.4647 240.8235 1097.7235 251.8882C1148.0176 263.9588 1108.7882 348.4529 1080.6235 322.3S1099.7353 219.7 1162.1 204.6118"
+            fill="none"
+            stroke="#e96e9d"
+            stroke-width="4.0235"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-11"
+      data-motion-rank="9"
+      data-enter-delay="772"
+      style="
+        --entry-delay: 772ms;
+        --float-duration: 13s;
+        --float-x: -12px;
+        --float-y: 20px;
+        --float-turn: 2deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          class="mark"
+          id="G-11"
+          data-piece-id="G-11"
+          data-name="青緑の低い描線"
+          data-edit-info="線幅=3.0176, 色=#18a593"
+        >
+          <title>G-11 青緑の低い描線</title>
+          <path
+            class="texture" filter="url(#chalk)"
+            d="M848.2647 832.2824C875.4235 796.0706 915.6588 812.1647 892.5235 831.2765S881.4588 866.4824 909.6235 857.4294S951.8706 828.2588 968.9706 835.3"
+            fill="none"
+            stroke="#18a593"
+            stroke-width="3.0176"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-20"
+      data-motion-rank="7"
+      data-enter-delay="641"
+      style="
+        --entry-delay: 641ms;
+        --float-duration: 14s;
+        --float-x: -10px;
+        --float-y: 17px;
+        --float-turn: -1.6deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          class="mark"
+          transform="translate(0 65)"
+          id="G-20"
+          data-piece-id="G-20"
+          data-name="中央から左へ抜ける空色の線"
+          data-edit-info="線幅=3.4, 色=#78b6cb"
+        >
+          <title>G-20 中央から左へ抜ける空色の線</title>
+          <path
+            class="texture" filter="url(#chalk)"
+            d="M674 799C619 778 571 850 527 834S499 785 468 811"
+            fill="none"
+            stroke="#78b6cb"
+            stroke-width="3.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </g>
+    </g>
+    <g
+      class="motif-entry"
+      data-motion-id="G-21"
+      data-motion-rank="2"
+      data-enter-delay="312"
+      style="
+        --entry-delay: 312ms;
+        --float-duration: 14s;
+        --float-x: 10px;
+        --float-y: 17px;
+        --float-turn: -1.6deg;
+      "
+    >
+      <g class="motif-drift">
+        <g
+          class="mark"
+          transform="translate(0 30)"
+          id="G-21"
+          data-piece-id="G-21"
+          data-name="左端の若草の描線"
+          data-edit-info="線幅=3, 色=#8fbf71"
+        >
+          <title>G-21 左端の若草の描線</title>
+          <path
+            class="texture" filter="url(#chalk)"
+            d="M8 716L43 782M22 706L60 777M36 699L76 770"
+            fill="none"
+            stroke="#8fbf71"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </g>
+      </g>
+    </g>
+    <g class="piece-label" transform="translate(1156.8252335108455 920.6698615842641)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-01</text>
+    </g>
+    <g class="piece-label" transform="translate(1107.1095247631838 603.5461909844169)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-02</text>
+    </g>
+    <g class="piece-label" transform="translate(1198.1685776476713 279.8302487265405)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-03</text>
+    </g>
+    <g class="piece-label" transform="translate(1256.1216341563334 518.7124834662517)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-04</text>
+    </g>
+    <g class="piece-label" transform="translate(1040.787577446958 404.8198747581834)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-05</text>
+    </g>
+    <g class="piece-label" transform="translate(1316.718726913934 814.2442999008551)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-07</text>
+    </g>
+    <g class="piece-label" transform="translate(1375.010007182414 417.52983931242613)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-08</text>
+    </g>
+    <g class="piece-label" transform="translate(27 567.0406466106881)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-12</text>
+    </g>
+    <g class="piece-label" transform="translate(300.99221315687515 846.4548525548742)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-13</text>
+    </g>
+    <g class="piece-label" transform="translate(162.676023824953 899.9522212854934)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-14</text>
+    </g>
+    <g class="piece-label" transform="translate(333.4380455777661 950)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-15</text>
+    </g>
+    <g class="piece-label" transform="translate(688.0237089704335 761.7398747855635)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-16</text>
+    </g>
+    <g class="piece-label" transform="translate(704.8505702993249 651.4215678976877)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-17</text>
+    </g>
+    <g class="piece-label" transform="translate(676.9574484463715 180.30099301457506)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-18</text>
+    </g>
+    <g class="piece-label" transform="translate(27 950)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-19</text>
+    </g>
+    <g class="piece-label" transform="translate(524.6744688513313 945.4474539340786)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-22</text>
+    </g>
+    <g class="piece-label" transform="translate(1056.4824 374.6059)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-10</text>
+    </g>
+    <g class="piece-label" transform="translate(848.2647 832.2824)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-11</text>
+    </g>
+    <g class="piece-label" transform="translate(674.0 799.0)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-20</text>
+    </g>
+    <g class="piece-label" transform="translate(8.0 716.0)">
+      <rect x="-24" y="-11" width="48" height="22" rx="3" />
+      <text y="4" text-anchor="middle">G-21</text>
+    </g>
+  </svg>
+</svg>

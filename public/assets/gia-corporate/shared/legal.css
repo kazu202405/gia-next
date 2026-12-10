@@ -1,0 +1,24 @@
+/* フッター下段の法務ページ・会員ログインへのリンク（gia-next で追加。納品版には無い） */
+.gia-footer {
+  --gia-footer-legal-color: #d4dfd6;
+}
+
+.gia-footer .footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  margin-top: 12px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.gia-footer .footer-legal a {
+  color: var(--gia-footer-legal-color);
+  text-decoration: none;
+}
+
+.gia-footer .footer-legal a:hover,
+.gia-footer .footer-legal a:focus-visible {
+  text-decoration: underline;
+}
