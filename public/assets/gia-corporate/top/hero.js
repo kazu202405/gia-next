@@ -1,5 +1,9 @@
 import { loadArtwork, prepareWaveHeadings } from "./artwork.js";
 
+// ヒーローの手書きの速さ。1 が納品時の速さ（3行で約10.6秒）。2 で約5.3秒。
+// 速さを変えるときは、この数字だけを変える（各線の長さ・間の取り方はそのまま比例して縮む）。
+const WRITE_SPEED = 2;
+
 async function initializeHero() {
   prepareWaveHeadings();
 
@@ -83,7 +87,7 @@ async function initializeHero() {
 
   function tick(now) {
     if (last !== null && !document.hidden) {
-      elapsed = Math.min(total, elapsed + Math.min(now - last, 100));
+      elapsed = Math.min(total, elapsed + Math.min(now - last, 100) * WRITE_SPEED);
     }
     last = now;
     render();
