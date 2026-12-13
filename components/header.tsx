@@ -3,7 +3,9 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
+import { CorporateHeader } from "./corporate-header";
 
 type NavChild = {
   label: string;
@@ -71,6 +73,16 @@ const loginChildren: NavChild[] = [
 ];
 
 export function Header() {
+  const pathname = usePathname();
+
+  if (pathname === "/founder" || pathname === "/privacy" || pathname === "/tokushoho") {
+    return <CorporateHeader key={pathname} />;
+  }
+
+  return <EditorialHeader />;
+}
+
+function EditorialHeader() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
