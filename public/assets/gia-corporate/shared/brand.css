@@ -1,0 +1,15 @@
+.gia-header-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22em;
+  white-space: nowrap;
+}
+
+.gia-header-logo::before {
+  content: "";
+  flex: none;
+  width: 0.92em;
+  height: 0.92em;
+  background-color: currentColor;
+  mask: url("../../../gia-logo.png") center / contain no-repeat;
+}
